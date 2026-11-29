@@ -101,6 +101,6 @@ flutter:
     - assets/icons/
     - assets/lottie/
     - assets/translations/
-    - .env
+    - .env.example
 
 
