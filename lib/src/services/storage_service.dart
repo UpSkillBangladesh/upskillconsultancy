@@ -6,7 +6,7 @@ class StorageService {
   StorageService._();
   static final StorageService instance = StorageService._();
 
-  late final SharedPreferences _prefs;
+  SharedPreferences? _prefs;
 
   /// Initialize SharedPreferences instance.
   FutureEither<void> init() async {
@@ -16,38 +16,44 @@ class StorageService {
     });
   }
 
+  Future<SharedPreferences> _getPrefs() async {
+    _prefs ??= await SharedPreferences.getInstance();
+    return _prefs!;
+  }
+
   // --- SETTERS ---
 
   FutureEither<bool> setString(String key, String value) async => 
-      runTask(() => _prefs.setString(key, value));
+      runTask(() async => (await _getPrefs()).setString(key, value));
 
   FutureEither<bool> setBool(String key, bool value) async => 
-      runTask(() => _prefs.setBool(key, value));
+      runTask(() async => (await _getPrefs()).setBool(key, value));
 
   FutureEither<bool> setInt(String key, int value) async => 
-      runTask(() => _prefs.setInt(key, value));
+      runTask(() async => (await _getPrefs()).setInt(key, value));
 
   FutureEither<bool> setDouble(String key, double value) async => 
-      runTask(() => _prefs.setDouble(key, value));
+      runTask(() async => (await _getPrefs()).setDouble(key, value));
 
   FutureEither<bool> setStringList(String key, List<String> value) async => 
-      runTask(() => _prefs.setStringList(key, value));
+      runTask(() async => (await _getPrefs()).setStringList(key, value));
 
   // --- GETTERS ---
 
-  String? getString(String key) => _prefs.getString(key);
-  bool? getBool(String key) => _prefs.getBool(key);
-  int? getInt(String key) => _prefs.getInt(key);
-  double? getDouble(String key) => _prefs.getDouble(key);
-  List<String>? getStringList(String key) => _prefs.getStringList(key);
+  String? getString(String key) => _prefs?.getString(key);
+  bool? getBool(String key) => _prefs?.getBool(key);
+  int? getInt(String key) => _prefs?.getInt(key);
+  double? getDouble(String key) => _prefs?.getDouble(key);
+  List<String>? getStringList(String key) => _prefs?.getStringList(key);
 
   // --- COMMON ---
 
-  bool containsKey(String key) => _prefs.containsKey(key);
+  bool containsKey(String key) => _prefs?.containsKey(key) ?? false;
 
   FutureEither<bool> remove(String key) async => 
-      runTask(() => _prefs.remove(key));
+      runTask(() async => (await _getPrefs()).remove(key));
 
   FutureEither<bool> clear() async => 
-      runTask(() => _prefs.clear());
+      runTask(() async => (await _getPrefs()).clear());
 }
+

@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "755492046389",
+    "project_id": "upskill-consultancy",
+    "storage_bucket": "upskill-consultancy.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:755492046389:android:c609596ca85a485d07d37c",
+        "android_client_info": {
+          "package_name": "com.upskillconsultancy.mobile"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "755492046389-1a4464vi30ir5rgejhbrtoetf86i36l3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2Z9P3peTJJyZgk8x_vkZVois7yXv6d78"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "755492046389-1a4464vi30ir5rgejhbrtoetf86i36l3.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "755492046389-ugb2ig84vgf3lkpm6meflp7o6h2uh259.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.upskillconsultancy.app"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -43,5 +43,17 @@
     "forgot_password_title": "Forgot Password",
     "forgot_password_subtitle": "Enter your email address to receive a reset link\nand regain access to your account.",
     "reset_link_sent": "Password reset link sent to your email."
+  },
+  "dashboard": {
+    "logout": "Cerrar sesión",
+    "delete_account": "Eliminar cuenta",
+    "delete_account_subtitle": "Elimina permanentemente tu cuenta y tus datos",
+    "deleting_account": "Eliminando tu cuenta...",
+    "delete_account_title": "¿Eliminar la cuenta permanentemente?",
+    "delete_account_warning": "Esta acción no se puede deshacer. Tu perfil de miembro y los datos asociados de la aplicación se eliminarán permanentemente.",
+    "delete_account_confirmation": "Escribe DELETE para confirmar",
+    "delete_account_confirmation_hint": "DELETE",
+    "delete_permanently": "Eliminar permanentemente",
+    "cancel": "Cancelar"
   }
 }
