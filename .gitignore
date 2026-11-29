@@ -16,8 +16,6 @@ migrate_working_dir/
 *.iws
 .idea/
 
-# see https://github.com/flutter/flutter/issues/1028
-
 # Flutter/Dart/Pub related
 **/doc/api/
 **/ios/Flutter/.last_build_id
@@ -32,12 +30,28 @@ migrate_working_dir/
 # Symbol processing related
 app.*.symbols
 
-# Temporary files & scripts
+# Node & temporary scripts
+node_modules
 branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
-.gitignore
-node_modules
+scratch/
+test_wix.js
+
+# Environment, signing & secrets
 .env
 .env.*
 !.env.example
+android/key.properties
+*.jks
+*.keystore
+*.p8
+*.p12
+*.mobileprovision
+
+# Large release artifacts & non-app files
+*.aab
+*.apk
+*.ipa
+assets/images/*.pdf
+assets/icons/WhatsApp*

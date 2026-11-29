@@ -117,4 +117,29 @@ Prefer these shortcuts over repeating `Theme.of(context)` in widgets.
 - Duplicate theme definitions per screen
 - Bypass design tokens for one-off “quick” UI
 
+---
+
+## Card Design System (Courses & ITES/AI Services)
+
+To maintain consistent visual elegance and highlight animated illustration graphics across the mobile app:
+
+1. **Card Geometry & Backdrop**:
+   - `width: 225`, `height: 318`, `BorderRadius: 12px`, padding: `12px`.
+   - Subtle outer border (`Color(0xFFE2E8F0)` / `Color(0xFF334155)`) and neutral soft shadow (no harsh neon glow).
+
+2. **Full-Focus Graphic Canvas**:
+   - Top container `height: 105px` with light/dark neutral canvas (`Color(0xFFF8FAFC)` / `Color(0xFF141920)`).
+   - `CachedNetworkImage` with `BoxFit.contain` — **no dark black vignette/gradient overlays** covering artwork.
+
+3. **Information Hierarchy**:
+   - **Title**: Bold `Poppins` (centered, 12.5–13.5px, max 2 lines with `BoxConstraints(minHeight: 34)`).
+   - **Participants / Category Subtitle**: `Inter` 11px in subtle gray.
+   - **Minimal Divider**: 28px width, 1.2px height centered divider.
+   - **Plan / Price Info**: 11px semi-bold centered text.
+
+4. **Action Button**:
+   - Full-width gradient "View Details" button with `LinearGradient(colors: [Color(0xFF2BA2DD), Color(0xFF1E88C7)])`, 34px height, 8px border radius.
+
+---
+
 For agent workflows and architecture boundaries, see **[AGENTS.md](AGENTS.md)**.

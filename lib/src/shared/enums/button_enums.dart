@@ -5,6 +5,7 @@ enum ButtonVariant {
   ghost,
   danger,
   success,
+  gradient,
 }
 
 enum ButtonSize {

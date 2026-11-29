@@ -99,7 +99,9 @@ class _ForgotPasswordView extends StatelessWidget {
                         enabled: !isLoading,
                         keyboardType: TextInputType.emailAddress,
                         label: 'auth.email'.tr(),
-                        prefixIcon: const Icon(IconsaxPlusBold.sms),
+                        hintText: 'name@example.com',
+                        borderRadius: BorderRadius.circular(10),
+                        prefixIcon: const Icon(IconsaxPlusLinear.sms),
                         validator: (v) {
                           if (AppUtils.isBlank(v)) {
                             return 'auth.email_required'.tr();
@@ -113,10 +115,16 @@ class _ForgotPasswordView extends StatelessWidget {
                       SizedBox(height: AppSpacing.lg),
                       AppButton(
                         label: 'Send Reset Link',
+                        gradient: const LinearGradient(
+                          colors: [Color(0xFF2BA2DD), Color(0xFF1E88C7)],
+                          begin: Alignment.topLeft,
+                          end: Alignment.bottomRight,
+                        ),
+                        borderRadius: BorderRadius.circular(10),
                         isLoading: isLoading,
+                        isFullWidth: true,
+                        height: ButtonSize.large,
                         onPressed: isLoading ? null : onForgotPassword,
-                        width: ButtonSize.large,
-                        isFullWidth: false,
                       ),
                     ],
                   ),

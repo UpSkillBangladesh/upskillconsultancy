@@ -18,7 +18,19 @@
   "home": {
     "home_title": "হোম",
     "welcome_home": "আপস্কিল কনসালটেন্সিতে স্বাগতম!",
-    "home_subtitle": "পেশাগত উৎকর্ষের পথে আপনার যাত্রা শুরু করুন।"
+    "home_subtitle": "পেশাগত উৎকর্ষের পথে আপনার যাত্রা শুরু করুন।",
+    "announcements": "বিজ্ঞপ্তি",
+    "view_all": "সবগুলো দেখুন",
+    "top_courses": "শীর্ষ কোর্সসমূহ",
+    "featured_courses": "ফিচার্ড কোর্সসমূহ",
+    "continue_learning": "পড়া চালিয়ে যান",
+    "resume_lesson": "পুনরায় শুরু করুন",
+    "practice_tools": "অনুশীলন টুলস",
+    "practice_tools_sub": "ইন্টারেক্টিভ কোডিং ল্যাব ও প্র্যাকটিস স্যান্ডবক্স",
+    "course_categories": "কোর্স ক্যাটাগরি",
+    "course_categories_sub": "ক্যারিয়ার-ভিত্তিক আইটি বিশেষায়ন",
+    "announcement_modal_title": "বিজ্ঞপ্তি ও আপডেট",
+    "close": "বন্ধ করুন"
   },
   "auth": {
     "log_in": "লগ ইন",
@@ -48,5 +60,55 @@
     "forgot_password_title": "পাসওয়ার্ড পুনরুদ্ধার",
     "forgot_password_subtitle": "অ্যাকাউন্ট পুনরুদ্ধার লিংক পেতে আপনার ইমেইল দিন।",
     "reset_link_sent": "আপনার ইমেইলে পাসওয়ার্ড রিসেট লিংক পাঠানো হয়েছে।"
+  },
+  "nav": {
+    "home": "হোম",
+    "courses": "কোর্সসমূহ",
+    "my_learning": "মাই লার্নিং",
+    "services": "সার্ভিস",
+    "dashboard": "ড্যাশবোর্ড"
+  },
+  "courses": {
+    "title": "কোর্সসমূহ",
+    "subtitle": "আমাদের বিশ্বমানের আইটি কোর্সগুলো ঘুরে দেখুন এবং নিজেকে দক্ষ করে তুলুন।",
+    "search_hint": "কোর্স বা বিষয় খুঁজুন...",
+    "popular": "জনপ্রিয় কোর্সসমূহ",
+    "categories": "ক্যাটাগরি",
+    "all": "সবগুলো",
+    "explore": "কোর্স ঘুরে দেখুন"
+  },
+  "my_learning": {
+    "title": "মাই লার্নিং",
+    "subtitle": "আপনার চলমান কোর্স, অগ্রগতি এবং লার্নিং পাথ ট্র্যাক করুন।",
+    "in_progress": "চলমান",
+    "completed": "সম্পন্ন",
+    "certificates": "সার্টিফিকেট",
+    "continue_learning": "পড়া চালিয়ে যান",
+    "resume": "রিজিউম করুন",
+    "joined_courses": "যুক্ত হওয়া কোর্সসমূহ"
+  },
+  "services": {
+    "title": "সার্ভিস",
+    "subtitle": "আমাদের আইটি কনসালটেন্সি, ট্রেনিং ও সফটওয়্যার সল্যুশন সেবাগুলো দেখুন।",
+    "consultation": "বিনামূল্যে পরামর্শ নিন",
+    "our_services": "আমাদের সেবাসমূহ"
+  },
+  "dashboard": {
+    "title": "ড্যাশবোর্ড",
+    "subtitle": "আপনার প্রোফাইল, অর্জন ও অ্যাকাউন্ট সেটিংস পরিচালনা করুন।",
+    "my_profile": "আমার প্রোফাইল",
+    "settings": "সেটিংস",
+    "dark_mode": "ডার্ক মোড",
+    "language": "ভাষা",
+    "logout": "লগ আউট",
+    "delete_account": "অ্যাকাউন্ট মুছুন",
+    "delete_account_subtitle": "আপনার অ্যাকাউন্ট ও ডেটা স্থায়ীভাবে মুছুন",
+    "deleting_account": "আপনার অ্যাকাউন্ট মোছা হচ্ছে...",
+    "delete_account_title": "অ্যাকাউন্ট স্থায়ীভাবে মুছবেন?",
+    "delete_account_warning": "এই কাজটি পূর্বাবস্থায় ফেরানো যাবে না। আপনার সদস্য প্রোফাইল এবং সংশ্লিষ্ট অ্যাপ ডেটা স্থায়ীভাবে মুছে যাবে।",
+    "delete_account_confirmation": "নিশ্চিত করতে DELETE লিখুন",
+    "delete_account_confirmation_hint": "DELETE",
+    "delete_permanently": "স্থায়ীভাবে মুছুন",
+    "cancel": "বাতিল"
   }
 }

@@ -5,11 +5,14 @@ class AppAssets {
   static const String _iconsPath = '$_basePath/icons';
 
   // SVGs
-  static const String googleIcon = '$_iconsPath/google.svg';
   static const String facebookIcon = '$_iconsPath/facebook.svg';
   static const String appleIcon = '$_iconsPath/apple.svg';
   
-  // You can add more categories here as well, such as:
-  // static const String _imagesPath = '$_basePath/images';
-  // static const String logo = '$_imagesPath/logo.png';
+  // Images / Logos
+  static const String logo = '$_iconsPath/uc_icon_transparent.png';
+  static const String ucIconDark = '$_iconsPath/uc_icon_dark.png';
+  static const String ucOfficialLogoJpg = '$_iconsPath/UpSkill-Consultancy-Logo-29-11-24-01.jpg';
+  static const String ucOfficialLogoLight = '$_iconsPath/upskill_logo_transparent.png';
+  static const String ucOfficialLogoDark = '$_iconsPath/upskill_logo_dark.png';
+  static const String googleLogo = '$_iconsPath/google logo.png';
 }
