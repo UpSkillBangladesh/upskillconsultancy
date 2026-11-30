@@ -73,5 +73,26 @@
 		</dict>
 		<key>UIStatusBarHidden</key>
 		<false/>
+		<key>ITSAppUsesNonExemptEncryption</key>
+		<false/>
+		<key>NSCameraUsageDescription</key>
+		<string>UpSkill Consultancy uses the camera to let you take profile photos and upload supporting documents.</string>
+		<key>NSPhotoLibraryUsageDescription</key>
+		<string>UpSkill Consultancy accesses your photo library so you can upload profile photos, images, and videos.</string>
+		<key>NSMicrophoneUsageDescription</key>
+		<string>UpSkill Consultancy uses the microphone when recording videos for profile or inquiry uploads.</string>
+		<key>GIDClientID</key>
+		<string>755492046389-om2h0793ds70vuhicgdgv9pe23pkuaea.apps.googleusercontent.com</string>
+		<key>CFBundleURLTypes</key>
+		<array>
+			<dict>
+				<key>CFBundleTypeRole</key>
+				<string>Editor</string>
+				<key>CFBundleURLSchemes</key>
+				<array>
+					<string>com.googleusercontent.apps.755492046389-om2h0793ds70vuhicgdgv9pe23pkuaea</string>
+				</array>
+			</dict>
+		</array>
 	</dict>
 </plist>
